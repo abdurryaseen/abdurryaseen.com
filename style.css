@@ -1218,3 +1218,20 @@ body.cart-open .cart-drawer { transform: none; }
 }
 
 .cart-note a { color: var(--crimson); }
+
+.coaching + .ai-offer { padding-top: 0; }
+.ai-price {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+  color: var(--gray);
+}
+.ai-price s { margin-right: 0.4rem; }
+.ai-price strong {
+  color: var(--white);
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin-right: 0.3rem;
+}
+.foundation .platform-grid { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1000px) { .foundation .platform-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 560px) { .foundation .platform-grid { grid-template-columns: 1fr; } }

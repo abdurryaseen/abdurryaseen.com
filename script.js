@@ -35,6 +35,13 @@ navLinks.forEach(link => {
   });
 });
 
+// Preselect the contact form topic from ?reason= (e.g. Book a Call links)
+var reasonSelect = document.querySelector('.contact-form select[name="reason"]');
+if (reasonSelect) {
+  var reason = new URLSearchParams(location.search).get('reason');
+  if (reason && reasonSelect.querySelector('option[value="' + reason + '"]')) reasonSelect.value = reason;
+}
+
 // Merch cart (saved in the visitor's browser)
 (function () {
   var KEY = 'ay_cart_v1';
@@ -64,7 +71,7 @@ navLinks.forEach(link => {
     '<div class="cart-foot">' +
       '<div class="cart-subtotal"><span>Subtotal</span><strong class="cart-total">$0.00</strong></div>' +
       '<button type="button" class="btn btn-primary cart-checkout">Checkout</button>' +
-      '<p class="cart-note" hidden>[PLACEHOLDER] Online checkout is coming soon. <a href="contact.html">Contact me</a> to place an order.</p>' +
+      '<p class="cart-note" hidden>Online checkout is coming soon. <a href="contact.html">Contact me</a> to place an order.</p>' +
     '</div>';
   document.body.appendChild(overlay);
   document.body.appendChild(drawer);
