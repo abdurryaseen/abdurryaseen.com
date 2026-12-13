@@ -195,6 +195,7 @@ body {
 }
 
 .btn {
+  display: inline-block;
   padding: 0.9rem 2rem;
   text-decoration: none;
   text-transform: uppercase;
@@ -364,6 +365,8 @@ body {
 .reaffirm-text {
   color: var(--gray);
   font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
 }
 
 /* Timeline */
